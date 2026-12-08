@@ -2,7 +2,7 @@
 
 A cozy platformer starring Jefferson, an orange tabby who is a bit derpy, loves everyone, and takes his naps seriously.
 
-### [Play in your browser](https://jf1shh.github.io/jefferson-adventures-play/)
+### [Play in your browser](https://jaredfisher.dev/jefferson-adventures-play/)
 
 It runs on phones, tablets, and computers, with nothing to install and no account.
 
@@ -108,7 +108,7 @@ Every background, character, prop, and sound effect is drawn and synthesised in 
 
 ## Links
 
-- Play on GitHub Pages: https://jf1shh.github.io/jefferson-adventures-play/
+- Play on GitHub Pages: https://jaredfisher.dev/jefferson-adventures-play/
 - Play on itch.io: https://jf1shh.itch.io/jefferson-adventures
 - Trailer and channel on YouTube: https://www.youtube.com/@JeffersonAdventures
 - Instagram: https://www.instagram.com/jeffersonadventures/
